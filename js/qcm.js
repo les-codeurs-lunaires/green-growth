@@ -34,8 +34,8 @@ let div_content = document.querySelector(`#sv-1`);
 document.addEventListener("DOMContentLoaded", function () {
     div_content.innerHTML = `
         <h1 id="title">Présentation du QCM</h1>
-        <p>Tous les gaz à effet de serre (responsable du réchauffement climatique) ne sont pas les mêmes,
-        mais il est difficile de comparer 1m² de méthane,
+        <p>Tous les gaz à effet de serre (responsables du réchauffement climatique) ne sont pas les mêmes,
+        mais il est difficile de comparer 1m³ de méthane,
         3Kg de dioxyde de carbone, et 4L de peroxyde d’azote.
         Pour simplifier cela, toutes nos mesures seront en KgCO2eq :
         équivalent kilo CO2.
